@@ -55,6 +55,14 @@ Modifique el programa para que lea el archivo carácter por carácter mediante g
 
 Implemente temporalmente la lectura mediante while (!archivo.eof()) y analice su comportamiento cuando el archivo termina con un salto de línea.
 
+* se crea una iteracion de mas porque el !archivo.eof() cuando haya terminado en la ulima palabra seguira marcado true dando una iteracion mas motrando valores que no van "
+
+
+CONTENIDO DEL ARCHIVO
+hola mundo┬í
+
+Total de caracteres: 0
+
 PARTE III: Almacenamiento de registros en archivos de texto
 
 Actividades

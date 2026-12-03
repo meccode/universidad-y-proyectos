@@ -22,11 +22,10 @@ int main()
 
     cout << "\nCONTENIDO DEL ARCHIVO\n";
 
-    while (archivo.get(caracter))
-
+    while (!archivo.eof())
     {
-        contador++;
-        cout << contador << ": " << caracter << endl;
+        getline(archivo, linea);
+        cout << linea << endl;
     }
 
     archivo.close();
