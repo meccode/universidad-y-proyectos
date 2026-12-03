@@ -7,6 +7,7 @@ int main()
 {
     string nombreArchivo, linea;
     int contador = 0;
+    char caracter;
 
     cout << "Ingrese el nombre del archivo: ";
     getline(cin, nombreArchivo);
@@ -21,16 +22,16 @@ int main()
 
     cout << "\nCONTENIDO DEL ARCHIVO\n";
 
-    while (archivo >> linea)
+    while (archivo.get(caracter))
 
     {
         contador++;
-        cout << contador << ": " << linea << endl;
+        cout << contador << ": " << caracter << endl;
     }
 
     archivo.close();
 
-    cout << "\nTotal de lineas: " << contador << endl;
+    cout << "\nTotal de caracteres: " << contador << endl;
 
     return 0;
 }

@@ -51,6 +51,8 @@ Ejecute el programa y compare los resultados. ¿El contador representa ahora el 
 * el numero de palabras porque el extractor solo lee hasta un espacion o salto de linea y como es un bucle se reinicio y pasa a la siguiente palabra como la siguiente linea *
 
 Modifique el programa para que lea el archivo carácter por carácter mediante get().
+
+
 Implemente temporalmente la lectura mediante while (!archivo.eof()) y analice su comportamiento cuando el archivo termina con un salto de línea.
 
 PARTE III: Almacenamiento de registros en archivos de texto
