@@ -48,6 +48,8 @@ Ejecute el programa e ingrese el nombre de un archivo inexistente.
 Ejecute nuevamente el programa e ingrese agenda.txt.
 Reemplace la instrucción:
 Ejecute el programa y compare los resultados. ¿El contador representa ahora el número de líneas o el número de palabras?
+* el numero de palabras porque el extractor solo lee hasta un espacion o salto de linea y como es un bucle se reinicio y pasa a la siguiente palabra como la siguiente linea *
+
 Modifique el programa para que lea el archivo carácter por carácter mediante get().
 Implemente temporalmente la lectura mediante while (!archivo.eof()) y analice su comportamiento cuando el archivo termina con un salto de línea.
 
