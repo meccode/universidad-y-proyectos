@@ -33,9 +33,14 @@ int main() {
 
         cout << "Saldo inicial: S/ ";
         cin >> saldo;
+
+        archivo << cuenta << endl;
+        archivo << nombres << endl;
+        archivo << apellidos << endl;
+        archivo << fixed << setprecision(2) << saldo << endl;
     }
 
     archivo.close();
+    cout << "\nRegistros almacenados correctamente." << endl;
     return 0;
-    
 }
